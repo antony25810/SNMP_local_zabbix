@@ -33,7 +33,7 @@ En el video se observa el ciclo completo de detección ante fallas en vivo:
 
 ## Pruébalo en 3 Segundos (Modo `--demo` sin Montar el Laboratorio)
 
-Cualquier evaluador o reclutador puede ejecutar la interfaz gráfica en su laptop sin necesidad de instalar GNS3, VirtualBox ni Cisco IOS:
+Cualquiera puede ejecutar la interfaz gráfica en su laptop sin necesidad de instalar GNS3, VirtualBox ni Cisco IOS:
 
 ```bash
 git clone https://github.com/antony25810/SNMP_local_zabbix.git
