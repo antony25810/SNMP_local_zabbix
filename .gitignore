@@ -1,0 +1,23 @@
+# Configuracion local con credenciales/rutas reales
+config.json
+.env
+
+# Respaldos y borradores locales
+_local_backup/
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

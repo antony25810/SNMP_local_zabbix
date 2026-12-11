@@ -1,0 +1,41 @@
+{
+  "DEFAULT_COMMUNITY": "public",
+  "DEFAULT_INTERVAL": 5,
+  "DEVICES": {
+    "R_ISP": {"ip": "200.10.10.1",  "type": "router", "x": 650, "y": 75},
+    "R1":    {"ip": "192.168.10.1", "type": "router", "x": 160, "y": 175},
+    "R2":    {"ip": "192.168.20.1", "type": "router", "x": 405, "y": 175},
+    "R3":    {"ip": "192.168.30.1", "type": "router", "x": 650, "y": 195},
+    "SW1":   {"ip": "192.168.10.2", "type": "switch", "x": 160, "y": 350},
+    "SW2":   {"ip": "192.168.20.2", "type": "switch", "x": 405, "y": 350},
+    "SW3":   {"ip": "192.168.30.2", "type": "switch", "x": 650, "y": 350}
+  },
+  "STATIC_LINKS": [
+    ["R1", "Fa0/0", "SW1", "Fa1/0"],
+    ["R2", "Fa0/0", "SW2", "Fa1/0"],
+    ["R3", "Fa0/0", "SW3", "Fa1/0"],
+    ["R1", "Fa1/0", "R2",  "Fa1/0"],
+    ["R2", "Fa2/0", "R3",  "Fa2/0"],
+    ["R1", "Fa2/0", "R3",  "Fa1/0"],
+    ["R3", "Fa2/1", "R_ISP", "Fa0/0"]
+  ],
+  "LAN_PARENTS": {
+    "192.168.10.": "SW1",
+    "192.168.20.": "SW2",
+    "192.168.30.": "SW3",
+    "192.168.40.": "R3"
+  },
+  "KNOWN_HOST_LABELS": {
+    "192.168.40.10": "Zabbix-VM"
+  },
+  "PING_IP_OVERRIDES": {
+    "192.168.40.10": "192.168.56.10"
+  },
+  "ALERT_CONFIG": {
+    "email_enabled": false,
+    "alert_on_recovery": true,
+    "gmail_user": "tu_correo@gmail.com",
+    "gmail_app_password": "xxxx xxxx xxxx xxxx",
+    "email_to": "destino@gmail.com"
+  }
+}
